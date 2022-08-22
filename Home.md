@@ -1,1 +1,1 @@
-Welcome to the unicodify wiki!
+* Have a look at our [FAQ](FAQ).
